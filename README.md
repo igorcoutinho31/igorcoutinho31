@@ -24,6 +24,16 @@ Trabalho principalmente com **Java e Spring Boot** no back-end, **Angular** no f
 | [blogPessoal](https://github.com/igorcoutinho31/blogPessoal) | Blog pessoal full stack, com back-end e front-end separados | Java · Spring Boot · Angular |
 | [FlowBankProjectGroup5](https://github.com/igorcoutinho31/FlowBankProjectGroup5) | Sistema bancário em grupo, da faculdade | Java · Swing · MySQL |
 
+## Sites que desenvolvi
+
+Sites feitos para clientes e publicados na Cloudflare. O código é privado, mas os sites estão no ar:
+
+| Site | O que é | Tecnologias |
+| --- | --- | --- |
+| [Essência Natural](https://www.lojaessencianatural.com.br) | Loja de perfumaria árabe e importada: catálogo com página de cada produto, sacola que fecha o pedido pelo WhatsApp e painel administrativo para produtos, preços, fotos e estoque | JavaScript · Cloudflare Workers · D1 |
+| [JF Parfum](https://jf-parfum.jfparfumdigital.workers.dev) | Catálogo de perfumes importados com busca e filtros, questionário "Encontre sua fragrância" e painel da loja | React · TypeScript · Tailwind CSS · Cloudflare Workers |
+| [ITech Solutions](https://itechdigital.com.br) | Site institucional com formulário de orçamento enviado por e-mail e proteção contra robôs | JavaScript · Cloudflare Pages · Resend · Turnstile |
+
 ## Estudos
 
 Os exercícios das aulas de Java, Python, HTML/CSS/JavaScript e Angular estão reunidos em [estudos](https://github.com/igorcoutinho31/estudos).
