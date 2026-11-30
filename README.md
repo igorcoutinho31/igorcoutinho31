@@ -37,3 +37,7 @@ Sites feitos para clientes e publicados na Cloudflare. O código é privado, mas
 ## Estudos
 
 Os exercícios das aulas de Java, Python, HTML/CSS/JavaScript e Angular estão reunidos em [estudos](https://github.com/igorcoutinho31/estudos).
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/igor-coutinho-5a874725a)
